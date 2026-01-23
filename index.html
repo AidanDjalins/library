@@ -14,9 +14,24 @@
         <h2>
             Feel free to add any books to the collection below. Happy reading!
         </h2>
-        <button onclick="">Add Book</button>
+        <button id="newBtn" onclick="">Add Book +</button>
     </div>
-    <div class="books">
+    <div id="form-modal">
+        <form id="form" action="./script.js">
+            <span class="close">&times;</span>
+            <legend>Book Details</legend>
+            <div id="book-details">
+                <p><input type='text' id='title' name='title' placeholder='Title...'></p>
+                <p><input type='text' id='author' name='author' placeholder='Author...'></p>
+                <p><input type='number' id='pages' name='pages' placeholder='Pages...'></p>
+            </div>
+            <div id="book-hasRead">
+                <p><label for="hasRead">Read: </label><input type="checkbox" id="hasRead" name="hasRead" id="hasRead"></p>
+            </div>
+            <button type="submit" form="form" id="addBtn">Add</button>
+        </form>
+    </div>
+    <div class="books" id="books-container">
 
     </div>
     <script src="script.js"></script>

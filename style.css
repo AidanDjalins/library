@@ -68,7 +68,8 @@ body {
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
-    gap: 1rem;
+    gap: 0.5rem;
+    padding: 0.5rem;
     align-items: center;
     width: 100%;
     height: 20vh;
@@ -95,4 +96,127 @@ body {
 .books {
     width: 100%;
     height: 80vh;
+    padding: 1rem;
+    gap: 1rem;
+    display: flex
+}
+
+/* FORM MODAL DESIGN */
+
+#form-modal {
+  display: none; 
+  position: fixed; 
+  z-index: 1; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  overflow: auto; 
+  background-color: rgb(0,0,0); 
+  background-color: rgba(0,0,0,0.4); 
+  font-size: 30px;
+}
+
+#form {
+  background-color: #fefefe;
+  margin: 15% auto; /* 15% from the top and centered */
+  padding: 20px;
+  border: 1px solid #888;
+  border-radius: 1rem;
+  width: 20%; /* Could be more or less, depending on screen size */
+}
+
+/* DOM ELEMENTS (styling for book elements when added) */
+
+.book {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-emphasis: none;
+  border: 5px solid black;
+  border-radius: 1rem;
+  height: 300px;
+  width: 300px;
+  padding: 1rem;
+  margin: 1rem;
+  background-color: #fbd082;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.author, .pages {
+  font-size: 1.5rem;
+}
+
+.title, .author, .pages {
+  margin-bottom: 1rem;
+}
+
+button:focus {outline:0;}
+
+.hasReadBtn { 
+  margin-bottom: 1rem;
+}
+
+#removeBtn, .hasReadBtn {
+  font-size: 1rem;
+  height: 35px;
+  width: 110px;
+  border-radius: 10px;
+  border: solid 3px black;
+  background-color: #d7d9da;
+}
+
+#addBtn {
+  font-size: 20px;
+  height: 35px;
+  width: 110px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: solid 3px black;
+}
+
+/* Form Modal (input styling) */
+
+input#title {
+  height: fit-content;
+  width: auto;
+  font-size: 1.5rem;
+  border: solid 3px black;
+}
+
+input#author {
+  height: content;
+  width: auto;
+  font-size: 1.5rem;
+  border: solid 3px black;
+}
+
+input#pages {
+  height: content;
+  width: auto;
+  font-size: 1.5rem;
+  border: solid 3px black;
+}
+
+.close {
+  color: #fff;
+  background-color: red;
+  border-radius: 50%;
+  width: 13%;
+  text-align: center;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+  
+.close:hover,
+.close:focus {
+  color: #aaa;
+  background-color: rgb(167, 0, 0);
+  text-decoration: none;
+  cursor: pointer;
 }
