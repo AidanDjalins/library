@@ -131,6 +131,7 @@ body {
 .book {
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
   align-items: start;
   text-emphasis: none;
   border: 5px solid black;
@@ -144,11 +145,11 @@ body {
 
 .title {
   font-weight: bold;
-  font-size: 2rem;
+  font-size: 1.5rem;
 }
 
 .author, .pages {
-  font-size: 1.5rem;
+  font-size: 1rem;
 }
 
 .title, .author, .pages {
